@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="12dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+        <TextView style="@style/Title" android:id="@+id/title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Cài đặt" android:accessibilityHeading="true" />
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingBottom="24dp">
+<TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Địa chỉ Immich" android:labelFor="@id/url" />
+<EditText style="@style/Field" android:id="@+id/url" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:inputType="textUri" android:hint="http://100.x.y.z:2283" android:importantForAutofill="no" />
+<TextView style="@style/Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Khi ra ngoài, dùng địa chỉ Immich trên Tailscale và bật Tailscale trên điện thoại." android:layout_marginTop="6dp" />
+<TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="API key" android:layout_marginTop="20dp" android:labelFor="@id/key" />
+<EditText style="@style/Field" android:id="@+id/key" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:inputType="textPassword" android:hint="Dán API key vào đây" android:importantForAutofill="no" />
+<TextView style="@style/Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tạo trên trang web Immich: Cài đặt tài khoản, API Keys. Chọn 4 quyền asset.upload, album.read, album.create và albumAsset.create." android:layout_marginTop="6dp" android:textIsSelectable="true" />
+<Button style="@style/Button" android:id="@+id/test" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kiểm tra kết nối" android:layout_marginTop="20dp" />
+<TextView style="@style/Body" android:id="@+id/result" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:layout_marginTop="12dp" android:accessibilityLiveRegion="polite" />
+<Button style="@style/Button.Main" android:id="@+id/save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lưu" android:layout_marginTop="12dp" />
+<TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:text="Thông báo khi tải xong" />
+<TextView style="@style/Small" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Chọn âm thanh khác hoặc tắt tiếng trong trang cài đặt của Android." />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+<Button style="@style/Button" android:id="@+id/sound" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn âm thanh" />
+<Button style="@style/Button.Link" android:id="@+id/sample" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Nghe thử" />
+</LinearLayout>
+<LinearLayout android:id="@+id/manage_media" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:orientation="vertical">
+<TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Xóa không cần hỏi lại" />
+<TextView style="@style/Small" android:id="@+id/manage_media_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" />
+<Button style="@style/Button" android:id="@+id/manage_media_open" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Mở cài đặt quyền" />
+</LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

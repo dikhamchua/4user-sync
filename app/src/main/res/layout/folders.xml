@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <TextView style="@style/Title" android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="8dp" android:text="Chọn thư mục" android:accessibilityHeading="true" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical" android:paddingStart="20dp" android:paddingEnd="12dp">
+        <TextView style="@style/Small" android:id="@+id/path" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+        <Button style="@style/Button.Link" android:id="@+id/up" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Quay lại" />
+    </LinearLayout>
+    <CheckBox style="@style/Tick" android:id="@+id/hide_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:checked="true" android:text="Ẩn thư mục rỗng" />
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <ListView android:id="@+id/entries" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@drawable/divider" android:dividerHeight="1dp" />
+        <TextView style="@style/Body" android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="20dp" android:text="Đang tìm thư mục có ảnh" />
+    </FrameLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/card" android:padding="16dp">
+        <Button style="@style/Button.Main" android:id="@+id/done" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Xong" />
+    </LinearLayout>
+</LinearLayout>
